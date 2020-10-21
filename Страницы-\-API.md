@@ -61,23 +61,36 @@ return picture.jpg
 return picture.jpg + mask + file_name
 
 Получение следующего фото по глубине
-
+**GET photo_next**: photo_id, mask_id
+- return photo.jpg + mask ?
 
 Получение предыдущего фото по глубине
-
+**GET photo_pred**: photo_id, mask_id
+- return photo.jpg + mask ?
 
 Получение следующей разметки для этого фото
-
+**GET mask_next**: photo_id, mask_id
+- return photo.jpg + mask ?
 
 Получение предыдущей разметки для этого фото
+**GET mask_pred**: photo_id, mask_id
+- return photo.jpg + mask ?
 
 Сохранение своей разметки
+**POST mask**: user_id, photo_id, mask
+- return \markup
 
 Получение списка всех своих моделей
+**GET models_list**: user_id
+- return [models]
 
 Вызов автосегментации с указанием модели
+**GET segmentation**: photo_id, model_id
+- return mask?
 
-Вызов автоклассификации с указанием модели
+Вызов автоклассификации с указанием модели:
+**GET classification**: mask.jpg, photo_id, model_id
+- return mask?
 
 ## Галерея
 
